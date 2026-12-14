@@ -18,10 +18,14 @@ Onshape Document: https://cad.onshape.com/documents/4fcb2e2092c7b8f6c2e7c126/w/a
 
 ## Pictures
 
-<img width="1342" height="673" alt="Pictures 1" src="https://github.com/user-attachments/assets/7a64dc14-096a-4a7c-a82f-34d5d499c2ce" />
-<img width="1276" height="679" alt="Pictures 2" src="https://github.com/user-attachments/assets/90f43a71-f2aa-4d84-81e4-ad7197b221b4" />
-<img width="1162" height="801" alt="Schem" src="https://github.com/user-attachments/assets/c81b27df-9982-4e1f-8f36-9d4dc0120be2" />
-<img width="1277" height="688" alt="PCB" src="https://github.com/user-attachments/assets/80bc3029-0bdd-4075-bf85-c7bf3e35a9e3" />
+<img width="1013" height="557" alt="Full2" src="https://github.com/user-attachments/assets/6a7b03d6-5505-426c-aacd-6fd11178db02" />
+<img width="993" height="532" alt="Full1" src="https://github.com/user-attachments/assets/53698e80-8c5f-4cff-ac3a-a79baf57660f" />
+<img width="1290" height="784" alt="PCB" src="https://github.com/user-attachments/assets/c2584380-dbf8-41d8-9435-7f7aa8862441" />
+<img width="1272" height="634" alt="PCB3D" src="https://github.com/user-attachments/assets/300494b3-5d73-467f-9428-5ede445f7749" />
+<img width="1173" height="834" alt="schem" src="https://github.com/user-attachments/assets/d1434375-a5d7-4472-ab03-ce1170b1f3d2" />
+
+
+
 
 
 ## BOM
