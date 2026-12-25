@@ -18,11 +18,12 @@ I mainly wanted to challenge myself and see what I could do without using a devk
 
 ## Pictures
 
-<img width="1013" height="557" alt="Full2" src="https://github.com/user-attachments/assets/6a7b03d6-5505-426c-aacd-6fd11178db02" />
-<img width="993" height="532" alt="Full1" src="https://github.com/user-attachments/assets/53698e80-8c5f-4cff-ac3a-a79baf57660f" />
-<img width="1290" height="784" alt="PCB" src="https://github.com/user-attachments/assets/c2584380-dbf8-41d8-9435-7f7aa8862441" />
-<img width="1272" height="634" alt="PCB3D" src="https://github.com/user-attachments/assets/300494b3-5d73-467f-9428-5ede445f7749" />
-<img width="1173" height="834" alt="schem" src="https://github.com/user-attachments/assets/d1434375-a5d7-4472-ab03-ce1170b1f3d2" />
+<img width="1121" height="718" alt="image" src="https://github.com/user-attachments/assets/aa4647e9-3b26-42f4-a31a-6210dc84b476" />
+<img width="1115" height="759" alt="image" src="https://github.com/user-attachments/assets/d1524c9f-e69d-4b24-9d88-28249ea9e560" />b
+<img width="1291" height="835" alt="image" src="https://github.com/user-attachments/assets/fb395bf2-9914-4fef-96a9-50a4c7ee505a" />
+<img width="1377" height="745" alt="image" src="https://github.com/user-attachments/assets/111e6987-219f-4753-ac76-8b8ba5ab9006" />
+<img width="1194" height="844" alt="image" src="https://github.com/user-attachments/assets/1342ff45-6834-43af-805c-bb1fed4432a1" />
+
 
 
 
