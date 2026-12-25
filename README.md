@@ -5,7 +5,7 @@ a Professional customizable MIDI Keyboard made by PieSquared. Has 1 octave worth
 
 I mainly wanted to challenge myself and see what I could do without using a devkit, and what better way to do this by making something about what I love, Music!
 
-Onshape Document: https://cad.onshape.com/documents/4fcb2e2092c7b8f6c2e7c126/w/a1f5aab5071a20b775f20b63/e/1a1cbc1f4bd564a001b92cae
+[Onshape Document: https://cad.onshape.com/documents/4fcb2e2092c7b8f6c2e7c126/w/a1f5aab5071a20b775f20b63/e/1a1cbc1f4bd564a001b92cae](https://cad.onshape.com/documents/333a92dbd7616c3360fb31b7/w/981078cbd6b93d94526fd0db/e/60d7030d322410d2a62bb5f6)
 
 ## Features
 - Customizable keys (Mainly used for soundboard)
