@@ -527,8 +527,8 @@
   "pcbnew": {
     "last_paths": {
       "idf": "",
-      "netlist": "./",
-      "plot": "../PRODUCTION/",
+      "netlist": "",
+      "plot": "Gerbers/",
       "specctra_dsn": "",
       "step": "AXIOM-Midi.step",
       "vrml": ""
@@ -665,7 +665,7 @@
         "uuid": "0806efdf-95a4-4032-a886-cf6bb0919386"
       }
     ],
-    "used_designators": "#FLG1-3,#PWR1-21,D1-2,H1-4,J1-5,R1-5,SW1-11,U1-3",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
