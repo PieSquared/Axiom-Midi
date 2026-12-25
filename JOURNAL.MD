@@ -3,7 +3,7 @@ title: "Axiom MIDI"
 github: "https://github.com/PieSquared/Axiom-Midi/tree/main"
 description: "Advanced MIDI keyboard powered by an esp 32. it has 2 knobs, a 6 key sound pad, and a 0.96inch screen. It has 12 keys to form one octave and each key has an LED on it. I am building it because I wanted to challenge myself with a bigger project"
 created_at: "2026-11-21"
-total_time: "20h 36m"
+total_time: "34h 6m"
 ---
 
 \---
@@ -383,3 +383,81 @@ I did not do much today, I made a very nice case that's easy to assemble, If i k
 ![](https://fabricate.hackclub-assets.com/3c4a77dcb81ff44a55d83b1aa27ad544391c05a146456e9c4329e1bbe7b32f67/image-png/image.png)
 
 **Total time spent: 3h 30m**
+
+# December 14, 2026: Changes MUST be made
+<!-- fabricate:entry 6334 -->
+
+## December 14,2026
+
+## Today
+
+Hello guys, alot has happened over the days I have been gone, mostly exams but I have been brainstorming ways to make this cheaper. I followed the reviewers recommendations and stuff like something about antenna keepout zone so i changed the case (I am using freecad now) and then the economic pcb part. I realized that the ESP32 is STANDARD ONLY which makes stuff a little confusing. I was brainstorming at night when I thought of using the rp2040. I did some research on it and it works with economic. The only problem with it is that I need a few extra stuff but I think its my only option right now. Claude lowk carried me with the researching part and debugging because I would not have done this without it ngl. Also, I looked into other forms of the ESP32 I need that are economic and they are all sold out. Right now I am trying to convert my whole entire project to RP2040 which is such a pain because I already re routed everything and now its all gone. But I really want to finish this project and see how it goes so wish me luck ig.
+
+## Tomorrow/Today
+
+Make the pcb changes
+
+
+![](https://fabricate.hackclub-assets.com/3f46121774260724a67a8455126ca7045f637af7281f6e47d35368cac249b3cc/image-png/image.png)
+![](https://fabricate.hackclub-assets.com/17dbb332d73a3c605e8937c1fc818b684944b53e94f22be3b798fe85b72b2322/image-png/image.png)
+
+**Total time spent: 4h**
+
+# December 16, 2026: Routed PCB for new RP2040 chip
+<!-- fabricate:entry 6632 -->
+
+## December 16,2026
+
+## Today
+
+Today I finished placing and routing everything for the new PCB. it was super annoying because the chip was not as big as the ESP so i could not make a via in a pad. I am not sure how I made it through but It still is kind of messy but I cant really do anything about that. Instead of grounding everything with lines I just did a ground pour which saved space for important stuff. I think it doesnt look that bad I tried organizing all the tracks. I added some Silk screen stuff like a qr code that puts a link to my github and a text saying the name of the project in a cool font and the author. Off topic but I lowk passed my exam even though I was doing ts all day yesterday lol
+
+## Tomorrow
+
+Make the firmware and remake the case
+
+![](https://fabricate.hackclub-assets.com/a65fdcde3dd13fbe5cbd386a658d541b5f1a5e55a8f7d4f52d894a25a32ea10f/image-png/image.png)
+
+![](https://fabricate.hackclub-assets.com/11a819d8d9471e57e35da40cf01a729709d921cab8072d652bfbca553e5c83b8/image-png/image.png)
+
+**Total time spent: 2h**
+
+# December 21, 2026: Made the firmware and client
+<!-- fabricate:entry 7321 -->
+
+## December 21, 2026
+
+## Today
+
+Today I did the firmware and the client, it was kind of annoying because I did not know how to use the RP2040 so I googled alot of stuff. And then I still couldn't figure it out and asked claude for help fr. I am still worried about the power even though I have alot of capacitors so I added a bunch of limits in the firmware and tried making it simple as possible. Power is really worrying for me because this thing has like 12 lights on it and if They are all white they need alot of power. The desktop client thing is kind of simple right now because I am not sure if i have the pins correct on it. I dont really have anything else to say. The reason I was not on for a while is because I got bored and lazy because I am on break right now.
+
+## Tomorrow or maybe some other day
+
+Case and submit
+ 
+
+![](https://fabricate.hackclub-assets.com/f0b7e3dd5685046c89dd75b90bde4e5391dd8853114739b30dd95caf3e132c55/image-png/image.png)
+![](https://fabricate.hackclub-assets.com/d41ed8443bfd239e50425dcc15421c9cdb2ec45281de47e3f707131bc5a89438/image-png/image.png)
+
+**Total time spent: 3h 30m**
+
+# December 24, 2026: FINISHED FINNALLY
+<!-- fabricate:entry 7725 -->
+
+## December 24, 2026
+
+## Today
+
+Hello guys... as you probably read the title, i am finally done after like 2 months lol. Its one day before Christmas which is perfect because I legit am so busy for the rest of the break. Today I finished the case and updated my github to make it ready to submit. The last step is to update journal.md.=anyways the case looks really cool now here are some design choices. First of all, I moved the 2 ring holder things to the top because I changed how big the PCB is. Then I Put a little rasberry pi logo over the rasberry pi chip cuz it looks cool Ig. and obviously we need to put the name but there was no space on the top so I put it on the right of the case. I also found a cheaper keycap which removes the shipping fee and lets me have more freedom with the PCB. 2 days ago was my birthday so I watched doomsday with my friends I felt that was necessary to flex about. Oh right and I also added 2 holes for the Boot and Reset buttons because it makes it easier to write the firmware and also because there was empty space and we gotta fill it in somehow right?
+
+## Tomorrow
+ 
+There is no tomorrow..
+
+We jst gotta wait for the review.
+
+
+![](https://fabricate.hackclub-assets.com/02036562f93f7c6655af1bd56fff4df978c3f88a77ad6aa7320ff3fda24b55f7/image-png/image.png)
+![](https://fabricate.hackclub-assets.com/be6cb55838d078a0a5470f96b2ac47d8a5204ca03915f950cccf59c6e1110af7/image-png/758127114-d1524c9f-e69d-4b24-9d88-28249ea9e560.png)
+
+**Total time spent: 4h**
