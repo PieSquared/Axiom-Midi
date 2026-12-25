@@ -43,6 +43,10 @@ I mainly wanted to challenge myself and see what I could do without using a devk
 
 For purchase cost and purchase links refer to BOM.csv
 
+# AI USE
+
+Ai was used in this project for researching different parts, debugging code, learning to write code for rp2040, and verifying things in the project.
+
 
 
 
